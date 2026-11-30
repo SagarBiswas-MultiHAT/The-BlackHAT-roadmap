@@ -5,14 +5,25 @@ edition = "2021"
 authors = ["Sagar Biswas (@SagarBiswas-MultiHAT)"]
 license = "MIT"
 repository = "https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap"
-description = "Offensive Rust in-memory payload execution prototype"
+description = "Controlled Windows x64 W^X memory lifecycle lab in Rust"
 
-[dependencies]
-windows-sys = { version = "0.52", features = [
+[lib]
+name = "offensive_rust_loader"
+path = "src/lib.rs"
+
+[[bin]]
+name = "offensive-rust-loader"
+path = "src/main.rs"
+
+[dependencies.windows-sys]
+version = "0.60"
+features = [
     "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_Diagnostics_Debug",
     "Win32_System_Memory",
     "Win32_System_Threading",
-] }
+]
 
 [profile.release]
 opt-level = "z"     # Optimize for size

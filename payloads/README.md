@@ -13,7 +13,7 @@ Rather than relying on public automated tools that trigger static signatures, th
 | Identifier | Focus | Language | Key Mechanics |
 | :---: | :--- | :---: | :--- |
 | **[01_dynamic_api_resolver](01_dynamic_api_resolver/)** | In-Memory Dynamic API Resolution | C | PEB traversal via `GS:[0x60]`, EAT parsing, DJB2 function hashing, decoupling from static IAT |
-| **[02_offensive_rust_loader](02_offensive_rust_loader/)** | EDR-Evading Memory Loader | Rust | Memory state flipping (`PAGE_READWRITE` to `PAGE_EXECUTE_READ`), zero RWX allocation flags, binary stripping |
+| **[02_offensive_rust_loader](02_offensive_rust_loader/)** | Controlled W^X Memory Lifecycle Lab | Rust | RW-to-RX state transition, instruction-cache flush, protection verification, thread and handle lifecycle |
 
 ---
 
