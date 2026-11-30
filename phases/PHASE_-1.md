@@ -894,7 +894,7 @@ The most important infrastructure principle: **your real teamserver IP must neve
 <div align="center">
 <table><tr><td>
 
-<img src="../assets/diagrams/PHASE_-1/7._Redirector_Architecture.png" alt="Authorization Changes Everything" width="1200"/>
+<img src="../assets/diagrams/PHASE_-1/7._Redirector_Architecture.png" alt="Redirector Architecture" width="1200"/>
 
 </td></tr></table>
 
@@ -1120,7 +1120,7 @@ Rule 6: Monitor warrant canaries for your VPS providers.
 <div align="center">
 <table><tr><td>
 
-<img src="../assets/diagrams/PHASE_-1/10._Stack_Architecture.png" alt="The Threat Model Process" width="1400"/>
+<img src="../assets/diagrams/PHASE_-1/10._Stack_Architecture.png" alt="Stack Architecture" width="1400"/>
 
 </td></tr></table>
 </div>
