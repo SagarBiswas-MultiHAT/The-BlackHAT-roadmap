@@ -11,7 +11,7 @@ The definitive, zero-to-elite offensive security engineering curriculum, low-lev
 <p align="center">
   <a href="https://github.com/SagarBiswas-MultiHAT"><img src="https://img.shields.io/badge/Author-Sagar%20Biswas-red.svg?style=for-the-badge&logo=github" alt="Author" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Version-v1.2.2-00ff66.svg?style=for-the-badge&logo=target" alt="Version" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Curriculum-44%2C900%2B%20Lines-blue.svg?style=for-the-badge&logo=gitbook" alt="Curriculum Volume" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Curriculum-44%2C600%2B%20Lines-blue.svg?style=for-the-badge&logo=gitbook" alt="Curriculum Volume" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Phases-8%20Phases%20(--1%20to%206)-orange.svg?style=for-the-badge&logo=target" alt="Phases" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Offensive%20Tools-300%2B%20Cataloged-red.svg?style=for-the-badge&logo=gnubash" alt="Tools" /></a>
   <a href="#"><img src="https://img.shields.io/badge/MITRE%20ATT%26CK-Enterprise%20v15%20%7C%20ICS%20%7C%20ATLAS-yellow.svg?style=for-the-badge&logo=matrix" alt="MITRE ATT&CK" /></a>
@@ -47,7 +47,7 @@ The definitive, zero-to-elite offensive security engineering curriculum, low-lev
 <div align="center">
 
 ```
-44,900+ Lines  ·  8 Phases  ·  300+ Tools  ·  200+ ATT&CK Techniques  ·  1,080+ Code Blocks  ·  150+ Diagrams  ·  325+ Lines (Payloads)
+44,600+ Lines  ·  8 Phases  ·  300+ Tools  ·  200+ ATT&CK Techniques  ·  1,060+ Code Blocks  ·  175+ Diagrams  ·  2,600+ Lines (Payloads)
 ```
 
 </div>
@@ -73,7 +73,7 @@ The definitive, zero-to-elite offensive security engineering curriculum, low-lev
 
 | Your Background | Recommended Entry Point | Modules | Estimated Time | Parallel Learning |
 | :--- | :--- | :---: | :---: | :--- |
-| Everyone starts here | [Phase -1: OPSEC & Infrastructure](phases/PHASE_-1.md) | 24 | 4-6 weeks | [Max Anonymity Workflow](black-bag/Max_Anonymity_Workflow.md) · [Survival Tactics](black-bag/BlackHat_Long-Term_Survival_Tactics.md) · [Mindset](field-guides/Philosophy_The_BlackHat_Mindset.md) · [FAQ](field-guides/FAQ.md) |
+| Everyone starts here | [Phase -1: OPSEC & Infrastructure](phases/PHASE_-1.md) | 24 | 3-5 weeks | [Max Anonymity Workflow](black-bag/Max_Anonymity_Workflow.md) · [Survival Tactics](black-bag/BlackHat_Long-Term_Survival_Tactics.md) · [Mindset](field-guides/Philosophy_The_BlackHat_Mindset.md) · [FAQ](field-guides/FAQ.md) |
 | Complete beginner | [Phase 0: Foundation](phases/PHASE_0.md) | 23 | 12-16 weeks | [Lab Setup Guide](field-guides/Lab_Setup_Guide.md) |
 | Web developer / bug bounty | [Phase 1: Web Security](phases/PHASE_1.md) | 39 | 8-12 weeks | - |
 | Sysadmin / network engineer | [Phase 2: Network & Infrastructure](phases/PHASE_2.md) | 23 | 10-14 weeks | - |
@@ -89,7 +89,7 @@ Fork the [Journey Tracker](TRACKER.md) to monitor your progress across phases.
 
 <br/>
 
-- It is recommended to use a mobile device because there are over 150 high-quality diagrams, which you can easily zoom in and out on mobile.
+- It is recommended to use a mobile device because there are over 175 high-quality diagrams, which you can easily zoom in and out on mobile.
 - Avoid using the GitHub app on mobile; instead, access GitHub through your browser in desktop view.
 - All diagrams have been tested in light mode, so using dark mode is not advised.
 - Are you facing any problems? Is there anything difficult to understand? Do you have any suggestions? Join the conversation and drop a comment in [GitHub Discussions](https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap/discussions/1). Community feedback and contributions are always welcome.
@@ -140,10 +140,10 @@ Fork the [Journey Tracker](TRACKER.md) to monitor your progress across phases.
 16. [Metadata: The Silent Killer](phases/PHASE_-1.md#16-metadata-the-silent-killer)
 17. [Secure Deletion: Leaving Nothing Behind](phases/PHASE_-1.md#17-secure-deletion-leaving-nothing-behind)
 18. [What Logs Exist on Every System You Touch](phases/PHASE_-1.md#18-what-logs-exist-on-every-system-you-touch)
-19. [Forensic Artifacts on Your Own Machine](phases/PHASE_-1.md#19-forensic-artifacts-on-your-own-machine) *(New in v5.5)*
-20. [Cold Boot and Evil Maid: Concrete Mitigations](phases/PHASE_-1.md#20-cold-boot-and-evil-maid-concrete-mitigations) *(Expanded in v5.5)*
-21. [When Things Go Wrong: The Burn Protocol](phases/PHASE_-1.md#21-when-things-go-wrong-the-burn-protocol) *(New in v5.5)*
-22. [Crew OPSEC and Cell Structure](phases/PHASE_-1.md#22-crew-opsec-and-cell-structure) *(New in v5.5)*
+19. [Forensic Artifacts on Your Own Machine](phases/PHASE_-1.md#19-forensic-artifacts-on-your-own-machine)
+20. [Cold Boot and Evil Maid: Concrete Mitigations](phases/PHASE_-1.md#20-cold-boot-and-evil-maid-concrete-mitigations)
+21. [When Things Go Wrong: The Burn Protocol](phases/PHASE_-1.md#21-when-things-go-wrong-the-burn-protocol)
+22. [Crew OPSEC and Cell Structure](phases/PHASE_-1.md#22-crew-opsec-and-cell-structure)
 23. [Phase -1 Milestones Checklist](phases/PHASE_-1.md#23-phase--1-milestones-checklist)
 24. [Resources](phases/PHASE_-1.md#24-resources)
 
@@ -706,7 +706,6 @@ Fork the [Journey Tracker](TRACKER.md) to monitor your progress across phases.
 5. [What This Document Cannot Give You](field-guides/Final_Word.md#what-this-document-cannot-give-you)
 6. [What GREATEST Looks Like in Practice](field-guides/Final_Word.md#what-greatest-looks-like-in-practice)
 7. [The Emerging Frontier: Beyond v6.0 / Research Horizons (2027-2028)](field-guides/Final_Word.md#the-emerging-frontier-beyond-v60--research-horizons-2027-2028)
-8. [Author and Version](field-guides/Final_Word.md#author-and-version)
 
 </details>
 
@@ -720,17 +719,17 @@ The cybersecurity industry is saturated with surface-level certification guides,
 
 **The BlackHAT Roadmap v1.2.2 · GREATEST Edition** is engineered on a fundamentally different principle: **understanding systems completely from the metal up.**
 
-This repository contains over **44,900 lines** of battle-tested technical documentation, weaponized code architectures, evasion mechanics, and operational security doctrines across 16 master modules. It bridges the gap between running automated point-and-click tools and operating as a tier-one security researcher, red team engineer, or exploit developer.
+This repository contains over **44,600 lines** of battle-tested technical documentation, weaponized code architectures, evasion mechanics, and operational security doctrines across 17 master modules. It bridges the gap between running automated point-and-click tools and operating as a tier-one security researcher, red team engineer, or exploit developer.
 
 ```
 +-----------------------------------------------------------------------------+
 | REPOSITORY AT A GLANCE (v1.2.2 · 2027 EDITION)                              |
 +-----------------------------------------------------------------------------+
-| Total Content Volume : 44,900+ lines of dense offensive engineering         |
-| Total Documentation  : ~1.80 MB source markdown across 16 master modules    |
+| Total Content Volume : 44,600+ lines of dense offensive engineering         |
+| Total Documentation  : ~1.88 MB source markdown across 17 master modules    |
 | Progression Depth    : 8 Core Phases (Phase -1 through Phase 6)             |
-| Section Count        : 440+ Major Sections (H2), 1,120+ Subsections (H3)    |
-| Code Implementation  : 1,080+ Verified Code Blocks across 13+ Languages     |
+| Section Count        : 440 Major Sections (H2), 1,120+ Subsections (H3)     |
+| Code Implementation  : 1,060+ Verified Code Blocks across 13+ Languages     |
 | Offensive Tooling    : 300+ Unique offensive tools cataloged                |
 | MITRE Alignment      : 200+ ATT&CK Techniques (Enterprise, ICS, ATLAS)      |
 | Compilable Labs      : Native C API Resolver & Offensive Rust In-Memory Dev |
@@ -810,11 +809,11 @@ To bridge the gap between theoretical comprehension and binary execution, the re
 payloads/
 |-- README.md                  # Master payload index, toolchains & lab prerequisites
 |-- 01_dynamic_api_resolver/   # Windows PEB traversal, In-Memory API export hashing in C (DJB2)
-`-- 02_offensive_rust_loader/  # Memory protection flips (RW -> RX), Native API wrapping in Rust
+`-- 02_offensive_rust_loader/  # Controlled W^X lifecycle (RW -> RX), icache flush & Win32 FFI in Rust
 ```
 
-- **[Payload 01: Dynamic API Resolver in C](payloads/01_dynamic_api_resolver/)**: Demonstrates resolving Windows API functions purely in memory by traversing the Process Environment Block (PEB) and hashing export table strings, defeating static Import Address Table (IAT) analysis.
-- **[Payload 02: Offensive Rust In-Memory Loader](payloads/02_offensive_rust_loader/)**: Demonstrates staging encrypted shellcode in memory, avoiding direct RWX allocation flags, and flipping memory permissions to executable (`PAGE_EXECUTE_READ`) immediately prior to thread dispatch.
+- **[Payload 01: Dynamic API Resolver in C](payloads/01_dynamic_api_resolver/)**: Demonstrates resolving Windows API functions purely in memory across x64, x86, and ARM64 by traversing the TEB/PEB and hashing Export Address Table strings with seeded DJB2 (including recursive forwarded export resolution and zero-CRT builds), eliminating static Import Address Table (IAT) dependencies.
+- **[Payload 02: Offensive Rust In-Memory Loader](payloads/02_offensive_rust_loader/)**: Demonstrates an RAII-managed W^X memory lifecycle (`StagedMemory`) that allocates private `PAGE_READWRITE` memory, writes a controlled payload, flushes the instruction cache, verifies and flips permissions to `PAGE_EXECUTE_READ` prior to inline or `CreateThread` dispatch, and releases memory on `Drop`.
 
 ---
 
@@ -895,7 +894,9 @@ If this curriculum provides value to your research or career, consider starring 
 If you find this project useful in your workflow, development, or security research, consider supporting **SagarBiswas-MultiHAT** in its ongoing maintenance and future updates (supports both One-Time and Monthly backing):
 
 [![Support on Polar.sh](https://img.shields.io/badge/Support%20on-Polar.sh-0062FF?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://buy.polar.sh/polar_cl_I7DT5UQNUs1Qjb4VrFYOiRA2nkb3RVVUJCnjr3o5SGK)
+&nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-sagarbiswas.multihat.dev-2563EB?style=for-the-badge&logo=todoist&logoColor=white)](https://sagarbiswas.multihat.dev/)
+&nbsp;
 [![Agency](https://img.shields.io/badge/Agency-multihat.dev-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://multihat.dev)
 
 ---
