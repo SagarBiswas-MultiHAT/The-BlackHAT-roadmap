@@ -2,7 +2,7 @@
 
 ## Overview
 
-This directory contains the visual design system, cybernetic HUD banner, and over 150 high-resolution architectural diagrams and execution flowcharts for **The BlackHAT Roadmap**.
+This directory contains the visual design system, cybernetic HUD banner, and over 185 high-resolution architectural diagrams and execution flowcharts for **The BlackHAT Roadmap**.
 
 ## Directory Structure
 

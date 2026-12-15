@@ -11,7 +11,7 @@ The definitive, zero-to-elite offensive security engineering curriculum, low-lev
 <p align="center">
   <a href="https://github.com/SagarBiswas-MultiHAT"><img src="https://img.shields.io/badge/Author-Sagar%20Biswas-red.svg?style=for-the-badge&logo=github" alt="Author" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Version-v1.2.2-00ff66.svg?style=for-the-badge&logo=target" alt="Version" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Curriculum-44%2C600%2B%20Lines-blue.svg?style=for-the-badge&logo=gitbook" alt="Curriculum Volume" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Curriculum-44%2C900%2B%20Lines-blue.svg?style=for-the-badge&logo=gitbook" alt="Curriculum Volume" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Phases-8%20Phases%20(--1%20to%206)-orange.svg?style=for-the-badge&logo=target" alt="Phases" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Offensive%20Tools-300%2B%20Cataloged-red.svg?style=for-the-badge&logo=gnubash" alt="Tools" /></a>
   <a href="#"><img src="https://img.shields.io/badge/MITRE%20ATT%26CK-Enterprise%20v15%20%7C%20ICS%20%7C%20ATLAS-yellow.svg?style=for-the-badge&logo=matrix" alt="MITRE ATT&CK" /></a>
@@ -47,7 +47,7 @@ The definitive, zero-to-elite offensive security engineering curriculum, low-lev
 <div align="center">
 
 ```
-44,600+ Lines  ·  8 Phases  ·  300+ Tools  ·  200+ ATT&CK Techniques  ·  1,060+ Code Blocks  ·  175+ Diagrams  ·  2,600+ Lines (Payloads)
+44,900+ Lines  ·  8 Phases  ·  300+ Tools  ·  200+ ATT&CK Techniques  ·  1,060+ Code Blocks  ·  185+ Diagrams  ·  2,600+ Lines (Payloads)
 ```
 
 </div>
@@ -74,7 +74,7 @@ The definitive, zero-to-elite offensive security engineering curriculum, low-lev
 | Your Background | Recommended Entry Point | Modules | Estimated Time | Parallel Learning |
 | :--- | :--- | :---: | :---: | :--- |
 | Everyone starts here | [Phase -1: OPSEC & Infrastructure](phases/PHASE_-1.md) | 24 | 3-5 weeks | [Max Anonymity Workflow](black-bag/Max_Anonymity_Workflow.md) · [Survival Tactics](black-bag/BlackHat_Long-Term_Survival_Tactics.md) · [Mindset](field-guides/Philosophy_The_BlackHat_Mindset.md) · [FAQ](field-guides/FAQ.md) |
-| Complete beginner | [Phase 0: Foundation](phases/PHASE_0.md) | 23 | 12-16 weeks | [Lab Setup Guide](field-guides/Lab_Setup_Guide.md) |
+| Complete beginner | [Phase 0: Foundation](phases/PHASE_0.md) | 23 | 5-8 months | [Lab Setup Guide](field-guides/Lab_Setup_Guide.md) |
 | Web developer / bug bounty | [Phase 1: Web Security](phases/PHASE_1.md) | 39 | 8-12 weeks | - |
 | Sysadmin / network engineer | [Phase 2: Network & Infrastructure](phases/PHASE_2.md) | 23 | 10-14 weeks | - |
 | Reverse engineer / CTF player | [Phase 3: Binary Exploitation & RE](phases/PHASE_3.md) | 21 | 12-16 weeks | [MITRE Reference](field-guides/MITRE_ATT&CK_Quick_Reference.md) · [Tools (300+)](field-guides/Tools_Inventory.md) · [Resources](field-guides/Resources_Aggregated.md) |
@@ -89,7 +89,7 @@ Fork the [Journey Tracker](TRACKER.md) to monitor your progress across phases.
 
 <br/>
 
-- It is recommended to use a mobile device because there are over 175 high-quality diagrams, which you can easily zoom in and out on mobile.
+- It is recommended to use a mobile device because there are over 185 high-quality diagrams, which you can easily zoom in and out on mobile.
 - Avoid using the GitHub app on mobile; instead, access GitHub through your browser in desktop view.
 - All diagrams have been tested in light mode, so using dark mode is not advised.
 - Are you facing any problems? Is there anything difficult to understand? Do you have any suggestions? Join the conversation and drop a comment in [GitHub Discussions](https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap/discussions/1). Community feedback and contributions are always welcome.
@@ -719,14 +719,14 @@ The cybersecurity industry is saturated with surface-level certification guides,
 
 **The BlackHAT Roadmap v1.2.2 · GREATEST Edition** is engineered on a fundamentally different principle: **understanding systems completely from the metal up.**
 
-This repository contains over **44,600 lines** of battle-tested technical documentation, weaponized code architectures, evasion mechanics, and operational security doctrines across 17 master modules. It bridges the gap between running automated point-and-click tools and operating as a tier-one security researcher, red team engineer, or exploit developer.
+This repository contains over **44,900 lines** of battle-tested technical documentation, weaponized code architectures, evasion mechanics, and operational security doctrines across 17 master modules. It bridges the gap between running automated point-and-click tools and operating as a tier-one security researcher, red team engineer, or exploit developer.
 
 ```
 +-----------------------------------------------------------------------------+
 | REPOSITORY AT A GLANCE (v1.2.2 · 2027 EDITION)                              |
 +-----------------------------------------------------------------------------+
-| Total Content Volume : 44,600+ lines of dense offensive engineering         |
-| Total Documentation  : ~1.88 MB source markdown across 17 master modules    |
+| Total Content Volume : 44,900+ lines of dense offensive engineering         |
+| Total Documentation  : ~1.90 MB source markdown across 17 master modules    |
 | Progression Depth    : 8 Core Phases (Phase -1 through Phase 6)             |
 | Section Count        : 440 Major Sections (H2), 1,120+ Subsections (H3)     |
 | Code Implementation  : 1,060+ Verified Code Blocks across 13+ Languages     |
